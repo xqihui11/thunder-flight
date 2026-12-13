@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<meta name="theme-color" content="#071018"><title>雷霆战机 · 深空断层</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app" data-state="menu">
+  <canvas id="view" aria-label="雷霆战机游戏画面"></canvas>
+  <div class="film" aria-hidden="true"></div>
+  <header class="top shell" id="header">
+    <a class="brand" href="index.html" aria-label="雷霆战机首页"><span class="mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M18 2 6 18h8l-2 12 14-17h-9z" fill="currentColor"/></svg></span><span>雷霆战机<small>THUNDER / FLIGHT SYSTEMS</small></span></a>
+    <div class="top-right"><span class="online"><i></i> 系统在线</span><button id="sound" class="utility" type="button" aria-pressed="true">音乐与音效 <span>开</span></button></div>
+  </header>
+  <section id="menu" class="shell menu" aria-label="选择作战模式">
+    <div class="menu-content">
+      <div class="eyebrow"><span></span> THUNDER STRIKE <b>//</b> 深空行动档案</div>
+      <h1>雷霆战机<span>深空断层</span></h1>
+      <p class="brief">穿越云海，潜入深渊，驶过霓虹之城。<br class="desktop">驾驶三种载具，突破十道封锁。</p>
+      <button class="flight-route" id="stages"><span><b id="route">全十关连续战役</b><small>2D 弹幕 ⇄ 3D 追尾　·　自动切换视角</small></span><strong>选择关卡 ↗</strong></button>
+      <div class="launch-row"><button class="primary" id="launch" type="button"><svg viewBox="0 0 24 24"><path d="m8 5 11 7-11 7z" fill="currentColor"/></svg> <span id="launchText">开始战役</span> <kbd>↵</kbd></button><button class="utility help-button" id="help" type="button">操作指南 <span>↗</span></button></div>
+    </div>
+    <div class="craft-tag"><i></i><div><b>TX–07</b><small>雷霆级原型截击机</small></div><span>01 / HANGAR</span></div>
+  </section>
+  <footer id="footer" class="shell footer"><span><i></i> 深空断层 <b>/</b> 作战模拟终端</span><span id="record">最高战绩　—</span></footer>
+  <section id="hud" class="hud" hidden aria-label="作战仪表">
+    <div class="hud-top"><div class="readout"><small id="hud-mode"></small><b id="score">000000</b></div><div class="readout center"><small id="wave"></small><b id="objective"></b></div><button class="utility" id="pause" type="button">暂停 <kbd>ESC</kbd></button></div>
+    <div id="boss" class="boss" hidden><b id="boss-name"></b><div class="meter"><i id="boss-fill"></i></div></div>
+    <div id="announcement" class="announcement" aria-hidden="true"></div>
+    <div id="lock" class="lock-text" hidden>目标锁定</div><div id="combo" class="combo" hidden></div>
+    <div class="hud-bottom"><div class="status"><div><small>机体完整度</small><b id="hull-text"></b></div><div class="meter"><i id="hull"></i></div><div><small>闪避充能</small><b id="dash-text"></b></div><div class="meter amber"><i id="dash"></i></div></div><div class="weapons"><small id="weapon"></small><b id="bombs"></b><small id="charge"></small></div></div>
+    <div id="tips">WASD 移动　空格开火　Shift 闪避　Q 换装　E 特殊攻击</div><div id="touch" class="touch"><span>拖动战机 · 自动射击</span><button data-action="dash" type="button">闪避</button><button data-action="weapon" type="button">换装</button><button data-action="bomb" type="button">脉冲</button></div>
+  </section>
+  <dialog id="dialog"><div class="dialog-inner"><div class="eyebrow"><span></span> THUNDER STRIKE</div><h2 id="dialog-title"></h2><div id="dialog-body"></div><div id="dialog-actions" class="dialog-actions"></div></div></dialog>
+</main>
+<script src="world.js"></script><script src="cinema.js"></script><script src="game.js"></script>
+</body></html>
